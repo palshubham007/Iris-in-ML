@@ -25,7 +25,10 @@ model.fit(X_train, y_train)
 
 predictions = model.predict(X_test)
 
+# Accuarcy of Model
 
+accuracy = accuracy_score(y_test, predictions)
+print(accuracy)
 
 
 
