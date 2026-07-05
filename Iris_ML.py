@@ -5,5 +5,10 @@ from sklearn.metrics import accuracy_score
 
 df = pd.read_csv("IRIS.csv")
 
+# Create a X and y 
+
+X = df.drop(["species"], axis=1)
+y = df["species"]
+print(X)
 
 
